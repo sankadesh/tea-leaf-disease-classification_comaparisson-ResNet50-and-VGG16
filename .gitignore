@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Large model files
+*.h5
+*.keras
+
+# Temporary files
+*.log
+*.tmp
+
+# Dataset folder
+# Uncomment this if you do NOT want to upload dataset to GitHub
+data/
